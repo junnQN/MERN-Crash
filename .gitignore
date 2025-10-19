@@ -27,3 +27,12 @@ Thumbs.db
 # Build outputs
 dist/
 build/
+
+# Obsidian
+obsidian/
+*.obsidian/
+.obsidian/
+
+# Claude
+.claude/
+.mcp.json
